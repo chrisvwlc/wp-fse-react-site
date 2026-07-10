@@ -1,0 +1,35 @@
+/*
+Theme Name: RCC2025
+Author: Chris Canning
+Author URI: https://example.com
+Description: A custom Full Site Editing Block theme for RCC using Tailwind CSS.
+Version: 1.0.0
+Requires at least: 5.8
+Requires PHP: 7.4
+Tags: custom, full site editing, block theme, tailwind css
+Text Domain: rcc2025
+License: GNU General Public License v2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+*/
+
+/* #rcc-contact-form-frontend form {
+  max-width: 60% !important;
+  width: 60%;
+  margin: 0 auto;
+} */
+
+ul.wp-block-list li {
+  position: relative; /* Make <li> a relative container */
+  padding-left: 2rem; /* Leave space for the icon marker */
+}
+
+ul.wp-block-list li::before {
+  content: "\f00c"; /* Unicode for Font Awesome solid 'check' icon */
+  font-family: "Font Awesome 5 Free"; /* Or "Font Awesome 6 Free" as appropriate */
+  font-weight: 900; /* Solid icons use font-weight: 900 */
+  position: absolute; /* Position marker relative to <li> */
+  left: 0; /* Align marker with the start of the <li> */
+  top: 0.2rem; /* Adjust marker vertically */
+  color: #0073e6; /* Icon/maker color */
+  font-size: 1rem; /* Marker size */
+}
